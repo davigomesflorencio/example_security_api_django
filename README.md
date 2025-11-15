@@ -21,3 +21,19 @@ Neste tutorial, exploramos três métodos de autenticação para o Django REST F
 - Padrão da indústria para acesso delegado seguro.
 - Suporta vários tipos de concessão (Senha, Credenciais do Cliente, Código de Autorização).
 - Ideal para integrações com terceiros e microsserviços.
+
+## Configurações
+
+### Apply database migrations
+
+> python manage.py migrate
+
+> python manage.py makemigrations
+
+### Create a superuser for admin access
+
+> python manage.py createsuperuser
+
+## Rodando a aplicação
+
+> python manage.py runserver 8000
